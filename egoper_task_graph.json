@@ -1,0 +1,214 @@
+{
+  "dataset": "EgoPER",
+  "source": {
+    "upstream": "https://github.com/robert80203/EgoPER_official",
+    "task_graph.txt_sha256": "da1891683d3f479b6f28a605de2c3e33e24bf6b05b626265f09043cae2a98ffa",
+    "annotation.json_sha256": "a79f3677c1671dc3955faeae0857dbaec4aa1e9f2a6ca4b6ea9db41f0c723409"
+  },
+  "activities": {
+    "coffee": {
+      "title": "Coffee",
+      "nodes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "edges": [
+        [1, 2],
+        [2, 13],
+        [5, 13],
+        [6, 7],
+        [7, 8],
+        [8, 12],
+        [9, 10],
+        [10, 11],
+        [11, 12],
+        [12, 13],
+        [13, 14],
+        [14, 15],
+        [15, 3],
+        [3, 4]
+      ],
+      "descriptions": {
+        "1": "Measure 12 ounces of cold water",
+        "2": "Transfer water to kettle",
+        "3": "Discard paper filter and coffee grounds",
+        "4": "Hold cup of coffee in front of you",
+        "5": "Put dripper on mug",
+        "6": "Fold paper filter in half to create semi-circle",
+        "7": "Fold it in half again to create quarter-circle",
+        "8": "Place paper filter in dripper and spread it into cone",
+        "9": "Weigh 25 grams of coffee beans",
+        "10": "Put coffee beans in coffee grinder",
+        "11": "Grind coffee for 20 seconds",
+        "12": "Transfer grounds to filter cone",
+        "13": "Check water temperature",
+        "14": "Pour a small amount of water on grounds",
+        "15": "Slowly pour the rest of water in circular motion"
+      },
+      "sentinels": {
+        "start": 0,
+        "end": 16,
+        "edges": [
+          [0, 1],
+          [0, 5],
+          [0, 6],
+          [0, 9],
+          [4, 16]
+        ]
+      }
+    },
+    "oatmeal": {
+      "title": "Oatmeal",
+      "nodes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "edges": [
+        [1, 4],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 6],
+        [6, 7],
+        [7, 8],
+        [8, 12],
+        [12, 13],
+        [13, 14],
+        [14, 15],
+        [15, 10],
+        [10, 11],
+        [15, 9]
+      ],
+      "descriptions": {
+        "1": "Measure 4 Tablespoons of quick-cook oats",
+        "2": "Measure 1/2 cup water",
+        "3": "Pour water to bowl",
+        "4": "Put bowl with water and oats in microwave",
+        "5": "Microwave for 30 seconds",
+        "6": "Remove bowl with water and oats from microwave",
+        "7": "Add handful of raisins",
+        "8": "Stir bowl using spoon after 30 seconds microwave",
+        "9": "Put bananas",
+        "10": "Sprinkle cinnamon on bowl",
+        "11": "Drizzle honey in bowl",
+        "12": "Put bowl with water, oats and raisins in microwave",
+        "13": "Microwave for 60 seconds",
+        "14": "Remove bowl with water, oats, and raisins from microwave",
+        "15": "Stir bowl using spoon after 60 seconds microwave"
+      },
+      "sentinels": {
+        "start": 0,
+        "end": 16,
+        "edges": [
+          [0, 1],
+          [0, 2],
+          [9, 16],
+          [11, 16]
+        ]
+      }
+    },
+    "pinwheels": {
+      "title": "Pinwheels",
+      "nodes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "edges": [
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 6],
+        [6, 7],
+        [7, 12],
+        [12, 8],
+        [8, 9],
+        [9, 10],
+        [10, 11],
+        [11, 13]
+      ],
+      "descriptions": {
+        "1": "Place tortilla on cutting board",
+        "2": "Use knife to scoop peanut butter",
+        "3": "Spread peanut butter onto tortilla",
+        "4": "Clean knife after spreading peanut butter",
+        "5": "Use knife to scoop jelly",
+        "6": "Spread jelly onto peanut butter on tortilla",
+        "7": "Roll tortilla",
+        "8": "Insert 5 toothpicks",
+        "9": "Trim right and left end of tortilla",
+        "10": "Discard two ends",
+        "11": "Slice using floss to get 5 pinwheels",
+        "12": "Clean knife after spreading jelly",
+        "13": "Place pinwheels on plate"
+      },
+      "sentinels": {
+        "start": 0,
+        "end": 14,
+        "edges": [
+          [0, 1],
+          [13, 14]
+        ]
+      }
+    },
+    "quesadilla": {
+      "title": "Quesadilla",
+      "nodes": [1, 2, 3, 4, 5, 6, 7, 8],
+      "edges": [
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [3, 5],
+        [4, 6],
+        [5, 6],
+        [6, 7],
+        [7, 8]
+      ],
+      "descriptions": {
+        "1": "Place tortilla on cutting board",
+        "2": "Use knife to scoop Nutella",
+        "3": "Spread Nutella onto tortilla",
+        "4": "Put banana slices on tortilla",
+        "5": "Sprinkle cinnamon onto tortilla",
+        "6": "Fold tortilla",
+        "7": "Slice using knife",
+        "8": "Place tortilla wedges on plate"
+      },
+      "sentinels": {
+        "start": 0,
+        "end": 9,
+        "edges": [
+          [0, 1],
+          [8, 9]
+        ]
+      }
+    },
+    "tea": {
+      "title": "Tea",
+      "nodes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "edges": [
+        [1, 2],
+        [2, 4],
+        [4, 5],
+        [5, 6],
+        [3, 6],
+        [6, 7],
+        [7, 8],
+        [8, 9],
+        [9, 10]
+      ],
+      "descriptions": {
+        "1": "Measure 12 ounces of cold water",
+        "2": "Transfer water to kettle",
+        "3": "Place tea bag in mug",
+        "4": "Check water temperature",
+        "5": "Pour water from kettle into mug",
+        "6": "Steep tea bag in mug for a few seconds",
+        "7": "Put tea bag into trash can",
+        "8": "Add honey to mug",
+        "9": "Stir using spoon",
+        "10": "Hold cup in front of you"
+      },
+      "sentinels": {
+        "start": 0,
+        "end": 11,
+        "edges": [
+          [0, 1],
+          [0, 3],
+          [10, 11]
+        ]
+      }
+    }
+  }
+}

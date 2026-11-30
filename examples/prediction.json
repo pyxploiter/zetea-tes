@@ -1,0 +1,12 @@
+{
+  "activity": "quesadilla",
+  "segments": [
+    {"start_time_sec": 2.1, "end_time_sec": 10.0, "matched_step_id": 1, "has_error": true},
+    {"start_time_sec": 25.0, "end_time_sec": 39.7, "matched_step_id": 5, "has_error": false},
+    {"start_time_sec": 42.0, "end_time_sec": 49.8, "matched_step_id": 4, "has_error": false},
+    {"start_time_sec": 54.4, "end_time_sec": 68.3, "matched_step_id": -1, "has_error": true},
+    {"start_time_sec": 69.2, "end_time_sec": 76.4, "matched_step_id": 6, "has_error": false},
+    {"start_time_sec": 76.5, "end_time_sec": 84.1, "matched_step_id": 7, "has_error": true},
+    {"start_time_sec": 85.0, "end_time_sec": 90.6, "matched_step_id": 8, "has_error": false}
+  ]
+}
